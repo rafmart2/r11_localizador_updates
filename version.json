@@ -1,7 +1,7 @@
 {
-  "version": "0.1.16",
-  "build_number": 16,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.16-build16/r11_localizador_v0.1.16.apk",
+  "version": "0.1.17",
+  "build_number": 17,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.17-build17/r11_localizador_v0.1.17.apk",
   "changelog": [
 "Añadida creación, edición y borrado de rutas personalizadas",
 "Añadida activación y desactivación de rutas",
