@@ -3,22 +3,19 @@
   "build_number": 18,
   "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.18-build18/r11_localizador_v0.1.18.apk",
   "changelog": [
-"Añadida creación, edición y borrado de rutas personalizadas",
-"Añadida activación y desactivación de rutas",
-"Mostrar ruta activa y su nombre en la pantalla principal",
-"Actualización automática del estado de la ruta al volver al visor principal",
-"Mejoras en la comprobación de conexiones entre trenes de una ruta",
-"Comprobación automática del tren al introducir 5 dígitos en las rutas",
-"Comprobacion de tren existente en rutas",
-"Autocompletado de estaciones en rutas",
-"Interfaz de rutas más compacta",
-"Mejora en la personalización de tamaños de la interfaz de rutas",
-
-"Corrección en el orden de estaciones en el tablón de horarios",
-"Corrección del filtro de calendario en fines de semana y festivos",
-"comprobacion de rutas cambiado a 5 minutos",
-"Mejora en el cálculo de diferencia de horarios GTFS vs PDF",
-
-"Añadido Changelog en la pantalla de nueva version"
+  "Mejorada la representacion, posicionamiento y la actualizacion de los trenes",
+  "Posibilidad de hacer zoom en pantalla",
+  "Cambio en los botones de menu",
+  "Ampliación de la base de datos ferroviaria con Cercanías y Larga Distancia/Alta Velocidad",
+  "Carga automática de datos ferroviarios desde los feeds GTFS oficiales de Renfe",
+  "Incorporación de 423 líneas ferroviarias y 2.161 estaciones",
+  "Incorporación de más de 142.000 viajes y 3.734 patrones de servicio",
+  "Añadido sistema independiente de actualización de la nueva red ferroviaria mediante GitHub Actions",
+  "Registro y control de las actualizaciones de cada fuente GTFS",
+  "Validación automática de los datos antes de incorporarlos a Supabase",
+  "Actualización de horarios, estaciones, líneas, patrones y calendarios",
+  "Preparada la estructura para incorporar nuevas fuentes ferroviarias, incluida FEVE",
+  "Separación de la nueva red ferroviaria del sistema actual de R11/RG1 para evitar interferencias",
+  "Mantenimiento del sistema GPS y del flujo de horarios existente de R11/RG1"
 ]
 }
