@@ -1,7 +1,7 @@
 {
-  "version": "0.1.18",
-  "build_number": 18,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.18-build18/r11_localizador_v0.1.18.apk",
+  "version": "0.1.19",
+  "build_number": 19,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.19-build19/r11_localizador_v0.1.19.apk",
   "changelog": [
   "Mejorada la representacion, posicionamiento y la actualizacion de los trenes",
   "Posibilidad de hacer zoom en pantalla",
