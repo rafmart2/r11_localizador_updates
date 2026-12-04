@@ -1,8 +1,9 @@
 {
-  "version": "0.1.19",
-  "build_number": 19,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.19-build19/r11_localizador_v0.1.19.apk",
+  "version": "0.1.20",
+  "build_number": 20,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.20-build20/r11_localizador_v0.1.20.apk",
   "changelog": [
+  "cambios en la estructura de los corredores y lineas",
   "Incorporado tratamiento de la red nacional",
   "Mejorada la representacion, posicionamiento y la actualizacion de los trenes",
   "Posibilidad de hacer zoom en pantalla",
@@ -16,7 +17,7 @@
   "Validación automática de los datos antes de incorporarlos",
   "Actualización de horarios, estaciones, líneas, patrones y calendarios",
   "Preparada la estructura para incorporar nuevas fuentes ferroviarias, incluida FEVE",
-  "Separación de la nueva red ferroviaria del sistema actual de R11/RG1 para evitar interferencias",
-  "Mantenimiento del sistema GPS y del flujo de horarios existente de R11/RG1"
+  "Separación de la nueva red ferroviaria del sistema actual para evitar interferencias",
+  "Mantenimiento del sistema GPS y del flujo de horarios existente"
 ]
 }

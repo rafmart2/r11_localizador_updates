@@ -1,4 +1,5 @@
 [
+  "cambios en la estructura de los corredores y lineas",
   "Incorporado tratamiento de la red nacional",
   "Mejorada la representacion, posicionamiento y la actualizacion de los trenes",
   "Posibilidad de hacer zoom en pantalla",
@@ -12,6 +13,6 @@
   "Validación automática de los datos antes de incorporarlos",
   "Actualización de horarios, estaciones, líneas, patrones y calendarios",
   "Preparada la estructura para incorporar nuevas fuentes ferroviarias, incluida FEVE",
-  "Separación de la nueva red ferroviaria del sistema actual de R11/RG1 para evitar interferencias",
-  "Mantenimiento del sistema GPS y del flujo de horarios existente de R11/RG1"
+  "Separación de la nueva red ferroviaria del sistema actual para evitar interferencias",
+  "Mantenimiento del sistema GPS y del flujo de horarios existente"
 ]
