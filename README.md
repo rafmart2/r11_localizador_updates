@@ -1,6 +1,6 @@
-# 🚆 R11 Localizador
+# 🚆 Localizador trenes de España
 
-Aplicación móvil para consultar en tiempo real la circulación de trenes de las líneas **R11 y RG1**, mostrando su posición sobre una representación gráfica de la línea ferroviaria.
+Aplicación móvil para consultar en tiempo real la circulación de trenes de España, mostrando su posición sobre una representación gráfica de la línea ferroviaria.
 
 La aplicación obtiene la información de circulación y permite consultar tanto la situación actual de los trenes como sus horarios y detalles de cada servicio.
 
@@ -196,4 +196,4 @@ Entre los datos utilizados se encuentran:
 
 ## 🚆 Objetivo de la aplicación
 
-**R11 Localizador** tiene como objetivo ofrecer una visualización sencilla y rápida del estado de la circulación ferroviaria en las líneas **R11 y RG1**, permitiendo saber dónde se encuentran los trenes, en qué dirección circulan, si acumulan retraso y consultar la información de sus servicios y horarios.
+**Localizador trenes** tiene como objetivo ofrecer una visualización sencilla y rápida del estado de la circulación ferroviaria en todas las líneas de España, permitiendo saber dónde se encuentran los trenes, en qué dirección circulan, si acumulan retraso y consultar la información de sus servicios y horarios.
