@@ -1,4 +1,5 @@
 [
+  "Solucionado fallo en la carga de datos ferroviarios",
   "Separación de lineas por corredores",
   "cambios en la estructura de los corredores y lineas",
   "Incorporado tratamiento de la red nacional",

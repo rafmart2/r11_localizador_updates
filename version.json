@@ -1,8 +1,9 @@
 {
-  "version": "0.1.22",
-  "build_number": 22,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.22-build22/r11_localizador_v0.1.22.apk",
+  "version": "0.1.23",
+  "build_number": 23,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.23-build23/r11_localizador_v0.1.23.apk",
   "changelog": [
+  "Solucionado fallo en la carga de datos ferroviarios",
   "Separación de lineas por corredores",
   "cambios en la estructura de los corredores y lineas",
   "Incorporado tratamiento de la red nacional",
