@@ -1,9 +1,9 @@
 {
-  "version": "0.1.21",
-  "build_number": 21,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.21-build21/r11_localizador_v0.1.21.apk",
+  "version": "0.1.22",
+  "build_number": 22,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.22-build22/r11_localizador_v0.1.22.apk",
   "changelog": [
-  "Separación de lineas",
+  "Separación de lineas por corredores",
   "cambios en la estructura de los corredores y lineas",
   "Incorporado tratamiento de la red nacional",
   "Mejorada la representacion, posicionamiento y la actualizacion de los trenes",
