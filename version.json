@@ -1,8 +1,11 @@
 {
-  "version": "0.1.24",
-  "build_number": 24,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.24-build24/r11_localizador_v0.1.24.apk",
+  "version": "0.1.26",
+  "build_number": 26,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.26-build26/r11_localizador_v0.1.26.apk",
   "changelog": [
+  "cambio en la opcion de buscar",
+  "añadido opcion de filtrar por línea o por corredor",
+  "arreglado union de corredores",
   "Solucionado fallo en la carga de datos ferroviarios",
   "Separación de lineas por corredores",
   "cambios en la estructura de los corredores y lineas",
