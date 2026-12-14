@@ -60,12 +60,7 @@ Permite saber si la información se está actualizando correctamente o si existe
 
 ### 🚆 Localización de trenes en tiempo real
 
-La aplicación muestra los trenes activos de las líneas:
-
-- **R11**
-- **RG1**
-
-Los trenes de otras líneas son ignorados.
+La aplicación muestra los trenes activos de todas las líneas de Esapaña.
 
 La posición visual se calcula a partir de las coordenadas GPS recibidas.
 
@@ -86,11 +81,6 @@ Esto permite mostrar correctamente trenes que se encuentran entre estaciones.
 ### 🧭 Dirección de circulación
 
 Cada tren dispone de una indicación visual de dirección mediante una flecha.
-
-Actualmente se distinguen los dos sentidos principales:
-
-- Barcelona → Figueres / Portbou / Cerbère.
-- Portbou / Figueres → Barcelona.
 
 ### ⏱️ Retrasos
 

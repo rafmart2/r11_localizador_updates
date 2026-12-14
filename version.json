@@ -1,28 +1,14 @@
 {
-  "version": "0.1.26",
-  "build_number": 26,
-  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.26-build26/r11_localizador_v0.1.26.apk",
+  "version": "0.1.27",
+  "build_number": 27,
+  "url": "https://github.com/rafmart2/r11_localizador_updates/releases/download/v0.1.27-build27/r11_localizador_v0.1.27.apk",
   "changelog": [
-  "cambio en la opcion de buscar",
-  "añadido opcion de filtrar por línea o por corredor",
-  "arreglado union de corredores",
-  "Solucionado fallo en la carga de datos ferroviarios",
-  "Separación de lineas por corredores",
-  "cambios en la estructura de los corredores y lineas",
-  "Incorporado tratamiento de la red nacional",
-  "Mejorada la representacion, posicionamiento y la actualizacion de los trenes",
-  "Posibilidad de hacer zoom en pantalla",
-  "Cambio en los botones de menu",
-  "Ampliación de la base de datos ferroviaria con Cercanías y Larga Distancia/Alta Velocidad",
-  "Carga automática de datos ferroviarios desde los feeds GTFS oficiales de Renfe",
-  "Incorporación de 423 líneas ferroviarias y 2.161 estaciones",
-  "Incorporación de más de 142.000 viajes y 3.734 patrones de servicio",
-  "Añadido sistema independiente de actualización de la nueva red ferroviaria",
-  "Registro y control de las actualizaciones de cada fuente GTFS",
-  "Validación automática de los datos antes de incorporarlos",
-  "Actualización de horarios, estaciones, líneas, patrones y calendarios",
-  "Preparada la estructura para incorporar nuevas fuentes ferroviarias, incluida FEVE",
-  "Separación de la nueva red ferroviaria del sistema actual para evitar interferencias",
-  "Mantenimiento del sistema GPS y del flujo de horarios existente"
+  "Horarios por corredor: al ver los horarios de un corredor aparecen todos sus trenes, de Cercanías y de media distancia.",
+  "Nuevo buscador: escribe una estación y verás los trenes que pasan por ella ese día.",
+  "Escribe origen y destino y verás cómo ir, directo o combinando dos líneas, con horas, espera y duración.",
+  "Puedes buscar para otro día y otra hora; por defecto, hoy y ahora.",
+  "El buscador está en la pantalla principal, en Horarios y al elegir ruta.",
+  "Búsquedas recientes, filtro por línea y «Ver más tarde» para seguir la lista.",
+  "Desde el buscador puedes abrir un corredor directamente en el mapa o en sus horarios."
 ]
 }
